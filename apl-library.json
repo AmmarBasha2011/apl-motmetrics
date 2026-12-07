@@ -1,0 +1,20 @@
+{
+  "name": "motmetrics",
+  "package": "motmetrics",
+  "version": "1.0.0",
+  "title": "مكتبة motmetrics — مكتبة motmetrics للغة APL للغة APL",
+  "description": "مكتبة motmetrics للغة APL. كلمات عربية للغة APL تلف حزمة motmetrics.",
+  "entry": "motmetrics_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "motmetrics"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "motmetrics"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-motmetrics"
+}
